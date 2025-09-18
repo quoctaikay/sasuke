@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uzumaki iOS - Đăng nhập</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-header">
+      <img src="uzumaki-ios.png" alt="App Icon">
+      <div>
+        <h2>UZUMAKI IOS</h2>
+        <p>Nhập key để truy cập</p>
+      </div>
+    </div>
+
+    <div class="login-box">
+      <div class="input-group">
+        <input type="password" id="keyInput" placeholder="Nhập key...">
+        <span class="toggle-eye" onclick="togglePassword()">👁️</span>
+      </div>
+      <button onclick="checkKey()">Đăng nhập</button>
+      <p id="errorMsg" style="color:red;font-weight:600;margin-top:10px;"></p>
+    </div>
+
+    <!-- Countdown key nnhat5.0 -->
+    <p id="specialCountdown" class="countdown"></p>
+
+    <div class="note">
+      Key test chỉ sử dụng 1 lần duy nhất trên mỗi thiết bị.
+      <span class="warning">⚠️ Key đặc biệt chỉ hiệu lực 16/09/2025 → 18/09/2025.</span>
+    </div>
+  </div>
+</body>
+</html>
